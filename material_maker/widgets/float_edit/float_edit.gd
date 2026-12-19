@@ -292,15 +292,16 @@ func _notification(what) -> void:
 			should_receive_input = true
 
 func update() -> void:
-	var is_hovered := Rect2(Vector2(), size).has_point(get_local_mouse_position()) or mode == Modes.SLIDING
-	$Slider.add_theme_stylebox_override("fill", get_theme_stylebox("fill_hover" if is_hovered else "fill_normal"))
-	$Slider.add_theme_stylebox_override("background", get_theme_stylebox("hover" if is_hovered else "normal"))
-
+	set_hover_theme(mode == Modes.SLIDING)
 	if editable:
 		$Edit.add_theme_color_override("font_uneditable_color", get_theme_color("font_color"))
 	else:
 		$Edit.remove_theme_color_override("font_uneditable_color")
 	$Edit.queue_redraw()
+
+func set_hover_theme(is_hovered : bool) -> void:
+	$Slider.add_theme_stylebox_override("fill", get_theme_stylebox("fill_hover" if is_hovered else "fill_normal"))
+	$Slider.add_theme_stylebox_override("background", get_theme_stylebox("hover" if is_hovered else "normal"))
 
 func _ready() -> void:
 	update()
@@ -308,11 +309,11 @@ func _ready() -> void:
 	max_value = max_value
 
 func _on_mouse_entered() -> void:
-	update()
+	set_hover_theme(true)
 	_show_sensitivity_tip()
 
 func _on_mouse_exited() -> void:
-	update()
+	set_hover_theme(false)
 
 func _on_edit_draw() -> void:
 	var is_focused = get_viewport().gui_get_focus_owner() == self or get_viewport().gui_get_focus_owner() == $Edit
