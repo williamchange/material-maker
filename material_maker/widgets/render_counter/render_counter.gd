@@ -17,6 +17,7 @@ const ITEM_AUTO : int                       = 1000
 const ITEM_RENDER_ENABLED : int             = 1001
 const ITEM_MATERIAL_STATS : int             = 1002
 const ITEM_TRIGGER_DEPENDENCY_MANAGER : int = 1003
+const ITEM_FORCE_MATERIAL_RELOAD : int      = 1004
 
 
 func _ready() -> void:
@@ -50,10 +51,15 @@ func _ready() -> void:
 		menu.add_separator()
 		menu.add_item("Material stats", ITEM_MATERIAL_STATS)
 		menu.add_item("Trigger dependency manager", ITEM_TRIGGER_DEPENDENCY_MANAGER)
+	else:
+		menu.add_separator()
+		menu.add_item("Force material reload", ITEM_FORCE_MATERIAL_RELOAD)
 	# GPU RAM tooltip
 	$GpuRam.tooltip_text = "Adapter: %s\nVendor: %s" % [ RenderingServer.get_video_adapter_name(), RenderingServer.get_video_adapter_vendor() ]
 
 func on_counter_change(count : int, pending : int) -> void:
+	print(count)
+	print(pending)
 	if pending == 0:
 		$ProgressBar.max_value = 1
 		$ProgressBar.value = 1
@@ -127,6 +133,10 @@ func _on_PopupMenu_id_pressed(id):
 			mm_deps.print_stats()
 		ITEM_TRIGGER_DEPENDENCY_MANAGER:
 			mm_deps.update()
+		ITEM_FORCE_MATERIAL_RELOAD:
+			for buffer in mm_deps.buffers:
+				mm_deps.buffer_invalidate(buffer)
+			mm_deps.update.call_deferred()
 
 func count_buffers(generator) -> int:
 	var buffers = 0
