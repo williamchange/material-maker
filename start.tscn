@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" path="res://start.gd" id="1"]
 [ext_resource type="Texture2D" uid="uid://cfugy4gny4tfh" path="res://material_maker/icons/godot_logo.svg" id="3"]
-[ext_resource type="FontFile" uid="uid://dttdyavpec18b" path="res://material_maker/fonts/vegur_regular.otf" id="3_vds4x"]
+[ext_resource type="FontFile" uid="uid://dttdyavpec18b" path="res://material_maker/fonts/vegur_regular.woff2" id="3_vds4x"]
 [ext_resource type="Texture2D" uid="uid://dntvnke4pcqqf" path="res://icon.png" id="4"]
 
 [node name="Start" type="Panel"]

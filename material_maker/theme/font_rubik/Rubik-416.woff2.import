@@ -2,13 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://lro0qdrhfytt"
-path="res://.godot/imported/Rubik-Light.ttf-13fd805c15d832b8e8ab75270a4f8128.fontdata"
+uid="uid://bn648prik7soq"
+path="res://.godot/imported/Rubik-416.woff2-c31cad056a4e3544de1cdd562f6b99b0.fontdata"
 
 [deps]
 
-source_file="res://material_maker/theme/font_rubik/Rubik-Light.ttf"
-dest_files=["res://.godot/imported/Rubik-Light.ttf-13fd805c15d832b8e8ab75270a4f8128.fontdata"]
+source_file="res://material_maker/theme/font_rubik/Rubik-416.woff2"
+dest_files=["res://.godot/imported/Rubik-416.woff2-c31cad056a4e3544de1cdd562f6b99b0.fontdata"]
 
 [params]
 
@@ -35,8 +35,7 @@ preload=[{
 "glyphs": [],
 "name": "New Configuration",
 "size": Vector2i(16, 0),
-&"variation_embolden": 0.0,
-&"variation_opentype": {}
+&"variation_embolden": 0.0
 }]
 language_support={}
 script_support={}

@@ -2,28 +2,28 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://bn648prik7soq"
-path="res://.godot/imported/Rubik-416.ttf-9f29828f94ff7ec55ee62012215ae21b.fontdata"
+uid="uid://btybkvkb8rtol"
+path="res://.godot/imported/DroidSansFallback.woff2-849efd4ea77eb29cb49a66358c7b6e4c.fontdata"
 
 [deps]
 
-source_file="res://material_maker/theme/font_rubik/Rubik-416.ttf"
-dest_files=["res://.godot/imported/Rubik-416.ttf-9f29828f94ff7ec55ee62012215ae21b.fontdata"]
+source_file="res://material_maker/fonts/DroidSansFallback.woff2"
+dest_files=["res://.godot/imported/DroidSansFallback.woff2-849efd4ea77eb29cb49a66358c7b6e4c.fontdata"]
 
 [params]
 
 Rendering=null
 antialiasing=1
-generate_mipmaps=false
+generate_mipmaps=true
 disable_embedded_bitmaps=true
 multichannel_signed_distance_field=true
-msdf_pixel_range=16
+msdf_pixel_range=20
 msdf_size=48
 allow_system_fallback=true
-force_autohinter=false
+force_autohinter=true
 modulate_color_glyphs=false
 hinting=1
-subpixel_positioning=4
+subpixel_positioning=1
 keep_rounding_remainders=true
 oversampling=0.0
 Fallbacks=null
@@ -33,7 +33,7 @@ compress=true
 preload=[{
 "chars": [],
 "glyphs": [],
-"name": "New Configuration",
+"name": "Nouvelle configuration",
 "size": Vector2i(16, 0),
 &"variation_embolden": 0.0
 }]

@@ -1,7 +1,7 @@
 extends MMGraphNodeMinimal
 class_name MMGraphPortal
 
-const LABEL_FONT = preload("res://material_maker/theme/font_rubik/Rubik-416.ttf")
+const LABEL_FONT = preload("res://material_maker/theme/font_rubik/Rubik-416.woff2")
 
 ## Whether portal's link is being edited
 ## (i.e. its associated LineEdit is visible)

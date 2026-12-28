@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://buwvapsuukd0n"
-path="res://.godot/imported/DroidSansJapanese.ttf-22552d3c449e7b4b8df49e5b346d8088.fontdata"
+path="res://.godot/imported/DroidSansJapanese.woff2-303b6c1739944d007f809be6915243f3.fontdata"
 
 [deps]
 
-source_file="res://material_maker/fonts/DroidSansJapanese.ttf"
-dest_files=["res://.godot/imported/DroidSansJapanese.ttf-22552d3c449e7b4b8df49e5b346d8088.fontdata"]
+source_file="res://material_maker/fonts/DroidSansJapanese.woff2"
+dest_files=["res://.godot/imported/DroidSansJapanese.woff2-303b6c1739944d007f809be6915243f3.fontdata"]
 
 [params]
 

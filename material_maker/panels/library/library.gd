@@ -13,7 +13,7 @@ var category_buttons = {}
 @onready var filter_line_edit : LineEdit = %Filter
 @onready var item_menu : PopupMenu = %ItemMenu
 
-var section_font = preload("res://material_maker/theme/font_rubik/Rubik-416.ttf")
+var section_font = preload("res://material_maker/theme/font_rubik/Rubik-416.woff2")
 
 const MINIMUM_ITEM_HEIGHT : int = 30
 
